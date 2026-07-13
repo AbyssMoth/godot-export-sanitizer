@@ -1,19 +1,22 @@
 {
 	"schema": 1,
-	"note": "Пример студии Abyss Moth. Это НЕ хардкод и не активная конфигурация: загружается кнопкой 'Загрузить пример студии' в панели, после чего его надо сохранить. Показывает типичный набор исключений: MCP-помощник, менеджер аддонов, линтер, авто-слайсер атласов. У других проектов конфиг по умолчанию пустой.",
+	"note": "Пример студии Abyss Moth. Это НЕ хардкод и не активная конфигурация: загружается кнопкой 'Загрузить пример студии' в панели, после чего его надо сохранить. Показывает типичный набор исключений: MCP-помощник, менеджер аддонов, линтер, авто-слайсер атласов, промо-скриншоты. У других проектов конфиг по умолчанию пустой.",
 	"common": {
 		"skip_prefixes": [
 			"res://addons/godot_ai/",
 			"res://addons/abyss_moth/abyss_moth_kit/",
 			"res://addons/abyss_moth/export_sanitizer/",
+			"res://addons/abyss_moth/promo_shot/",
 			"res://addons/gdscript-linter/",
 			"res://addons/atlas_auto_slicer/"
 		],
 		"skip_exact": [
-			"res://gdlint.json"
+			"res://gdlint.json",
+			"res://promo_shot.config.tres"
 		],
 		"strip_settings": [
 			"autoload/_mcp_game_helper",
+			"autoload/PromoShot",
 			"editor_plugins/enabled"
 		],
 		"sanitize_class_cache": true
