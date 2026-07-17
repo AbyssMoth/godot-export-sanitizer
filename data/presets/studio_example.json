@@ -1,14 +1,22 @@
 {
 	"schema": 1,
-	"note": "Пример студии Abyss Moth. Это НЕ хардкод и не активная конфигурация: загружается кнопкой 'Загрузить пример студии' в панели, после чего его надо сохранить. Показывает типичный набор исключений: MCP-помощник, менеджер аддонов, линтер, авто-слайсер атласов, промо-скриншоты. У других проектов конфиг по умолчанию пустой.",
+	"note": "Пример студии Abyss Moth. Это НЕ хардкод и не активная конфигурация: загружается кнопкой 'Загрузить пример студии' в панели, после чего его надо сохранить. Список - только редакторные инструменты, которым нечего делать в сборке: менеджер аддонов, санитайзер, MCP-помощник, редактор скриптов, линтер, обфускатор, слайсеры атласов, оверлей draw call, промо-скриншоты, рекордер шортсов, тоггл нод. ВАЖНО: сюда нельзя вносить рантайм-аддоны, которые нужны игре в проде (godot_cas, godotx_firebase, vpn_detector, android_local_notifications, autoclicker_guard) - их вырезание ломает сборку. У других проектов конфиг по умолчанию пустой.",
 	"common": {
 		"skip_prefixes": [
-			"res://addons/godot_ai/",
 			"res://addons/abyss_moth/abyss_moth_kit/",
+			"res://addons/abyss_moth/atlas_forge/",
 			"res://addons/abyss_moth/export_sanitizer/",
+			"res://addons/abyss_moth/node_process_toggle/",
 			"res://addons/abyss_moth/promo_shot/",
+			"res://addons/godot_ai/",
+			"res://addons/script-ide/",
 			"res://addons/gdscript-linter/",
-			"res://addons/atlas_auto_slicer/"
+			"res://addons/gdmaim/",
+			"res://addons/atlas_auto_slicer/",
+			"res://addons/atlas_texture_slicer/",
+			"res://addons/draw_call_overlay/",
+			"res://addons/release_sanitizer/",
+			"res://addons/shorts_recorder/"
 		],
 		"skip_exact": [
 			"res://gdlint.json",
